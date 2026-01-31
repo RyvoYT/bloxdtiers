@@ -1,0 +1,59 @@
+/* 🎮 HOTBAR - Estilo negro con blanco (mismo diseño visual que el original) */
+
+.HotBar .HotBarGameItemsContainer {
+  background-image: url('https://iili.io/KuVbMPt.png') !important; /* reemplazo del azul por negro */
+  display: flex;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  gap: 0rem !important;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.35)); /* brillo blanco difuminado */
+}
+
+/* Slots normales */
+.HotBar .HotBarGameItemsContainer .InvenItem {
+  align-items: center;
+  background-color: #00000000 !important;
+  border: 0rem #00000000 !important;
+  border-radius: 0rem !important;
+  outline: 0px #00000000 !important;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  background-image: url('https://iili.io/Fr1pO7a.png') !important; /* ítem negro con difuminado */
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.25),
+              0 0 8px rgba(255, 255, 255, 0.2); /* glow blanco sutil */
+  transition: all 0.2s ease-in-out;
+}
+
+/* Botones del hotbar */
+.HotBar .HotBarItem.ButtonHotBarItem {
+  align-items: center;
+  background-color: #00000000 !important;
+  border: 0rem #00000000 !important;
+  border-radius: 0rem !important;
+  outline: 0px #00000000 !important;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  background-image: url('https://iili.io/Fr1pO7a.png') !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.25),
+              0 0 8px rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Slot seleccionado */
+.Selected {
+  background-image: url('https://iili.io/Fr1lnLv.png') !important; /* reemplazo del azul brillante */
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  scale: 1.05 !important;
+  border: 0rem #00000000 !important;
+  border-radius: 0rem !important;
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.4),
+              inset 0 0 10px rgba(255, 255, 255, 0.25); /* glow blanco más fuerte */
+  filter: brightness(1.2);
+}
